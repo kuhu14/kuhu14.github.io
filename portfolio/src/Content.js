@@ -10,7 +10,8 @@ export default function Content() {
   }
   //needs to fetch and populate products array from mongodb through node.js once url loads
     const [products, setProducts] = useState([]) //created an array called products & have to call setProducts function to add anything to the array
-    const url = "http://localhost:8080/" //node.js url to be used
+    //const url = "http://localhost:8080/" //node.js url to be used
+    const url ="https://backend-kues.onrender.com"
     const getData = async () =>{
         const respose = await axios.get(url) //takes a few extra milliseconds to get data from api
         setProducts(respose.data)
