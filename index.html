@@ -11,7 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/font/lucide.css">
-    <link rel="stylesheet" href="/asset/css/styles.css?v=20261211j">
+    <link rel="stylesheet" href="/asset/css/styles.css?v=20261211k">
 </head>
 <body>
     <header class="topbar">
@@ -19,7 +19,10 @@
             <img class="monogram" src="/asset/images/K.png" alt="" width="44" height="44">
             <span class="brand-window" aria-live="polite"><span class="brand-text">Home</span></span>
         </a>
-        <nav class="nav" aria-label="Sections">
+        <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Sections">
             <a href="#Home">Home</a>
             <a href="#About">About</a>
             <a href="#Skills">Skills</a>
@@ -440,6 +443,21 @@
                 el.addEventListener('mouseleave', close);
                 el.addEventListener('blur', close);
             });
+        })();
+
+        // Phone menu: the three-line button opens and closes the section list
+        (function () {
+            var btn = document.querySelector('.menu-btn'), bar = document.querySelector('.topbar');
+            function setOpen(open) {
+                bar.classList.toggle('menu-open', open);
+                btn.setAttribute('aria-expanded', open);
+                btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+            }
+            btn.addEventListener('click', function () { setOpen(!bar.classList.contains('menu-open')); });
+            document.querySelectorAll('.nav a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
+            document.addEventListener('click', function (e) { if (!bar.contains(e.target)) setOpen(false); });
+            document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
+            addEventListener('resize', function () { if (innerWidth > 768) setOpen(false); });
         })();
     </script>
 </body>

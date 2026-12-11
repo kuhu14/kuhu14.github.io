@@ -116,6 +116,8 @@ a{ color: inherit; }
 }
 .nav a:hover::after, .nav a.active::after{ transform: scaleX(1); }
 
+.menu-btn{ display: none; }
+
 /* ---------- Page frame ---------- */
 .page{
     min-height: calc(100vh - var(--bar));
@@ -531,10 +533,34 @@ a{ color: inherit; }
 
 /* ---------- Phones ---------- */
 @media (max-width: 768px){
-    :root{ --bar: 96px; }
-    .topbar{ height: auto; min-height: var(--bar); flex-direction: column; justify-content: center; gap: 8px; padding: 10px 16px; }
-    .nav{ gap: 16px; justify-content: center; }
-    .nav a{ font-size: 14px; }
+    :root{ --bar: 60px; }
+    .topbar{ padding: 0 16px; }
+    /* Three-line menu button */
+    .menu-btn{
+        display: flex; flex-direction: column; justify-content: center; gap: 5px;
+        width: 44px; height: 44px; padding: 0 10px;
+        background: none; border: 0; border-radius: 10px; color: var(--dark); cursor: pointer;
+    }
+    .menu-btn span{ display: block; height: 2.5px; border-radius: 2px; background: currentColor; transition: transform .25s ease, opacity .2s ease; }
+    .menu-open .menu-btn span:nth-child(1){ transform: translateY(7.5px) rotate(45deg); }
+    .menu-open .menu-btn span:nth-child(2){ opacity: 0; }
+    .menu-open .menu-btn span:nth-child(3){ transform: translateY(-7.5px) rotate(-45deg); }
+    /* Dropdown list */
+    .nav{
+        position: absolute; top: 100%; left: 0; right: 0;
+        flex-direction: column; flex-wrap: nowrap; gap: 0;
+        background: var(--green);
+        padding: 4px 16px 12px;
+        box-shadow: 0 12px 20px rgba(34, 90, 46, 0.2);
+        transform: translateY(-8px); opacity: 0; visibility: hidden;
+        transition: transform .2s ease, opacity .2s ease, visibility .2s;
+    }
+    .menu-open .nav{ transform: none; opacity: 1; visibility: visible; }
+    .nav a{ font-size: 16px; padding: 12px 4px; border-bottom: 1px solid rgba(34, 90, 46, 0.15); }
+    .nav a:last-child{ border-bottom: 0; }
+    .nav a::after{ display: none; }
+    .nav a.active{ font-weight: 700; }
+    .nav a.active::before{ content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 10px; border-radius: 50%; background: var(--dark); vertical-align: middle; }
     .page{ min-height: 0; padding: 56px 0; }
     .hero{ min-height: calc(100svh - var(--bar)); }
     .wrap{ padding: 0 16px; }
