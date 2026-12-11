@@ -11,7 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/font/lucide.css">
-    <link rel="stylesheet" href="/asset/css/styles.css?v=20261211g">
+    <link rel="stylesheet" href="/asset/css/styles.css?v=20261211i">
 </head>
 <body>
     <header class="topbar">
@@ -411,6 +411,34 @@
             addEventListener('resize', update);
             addEventListener('hashchange', function () { setTimeout(update, 60); });
             update();
+        })();
+
+        // Skill buttons grow on hover and push their neighbours along. A button at the end of a row
+        // has no room to grow, so it would wrap to the next line, slip out from under the cursor and
+        // flicker. Give it a matching negative right margin so it stays on its line and grows into
+        // the space on the right instead.
+        (function () {
+            document.querySelectorAll('.skill').forEach(function (el) {
+                var reset;
+                function open() {
+                    clearTimeout(reset);
+                    el.style.marginRight = '';
+                    // Measure the button collapsed (for its position) and fully open (for its width),
+                    // independent of wherever the hover transition currently is
+                    el.classList.add('skill-measure');
+                    var left = el.getBoundingClientRect().left;
+                    el.classList.add('skill-measure-open');
+                    var openWidth = el.getBoundingClientRect().width;
+                    el.classList.remove('skill-measure', 'skill-measure-open');
+                    var over = left + openWidth - el.parentElement.getBoundingClientRect().right;
+                    if (over > 0) el.style.marginRight = -Math.ceil(over + 1) + 'px';
+                }
+                function close() { reset = setTimeout(function () { el.style.marginRight = ''; }, 320); }
+                el.addEventListener('mouseenter', open);
+                el.addEventListener('focus', open);
+                el.addEventListener('mouseleave', close);
+                el.addEventListener('blur', close);
+            });
         })();
     </script>
 </body>
