@@ -1,18 +1,18 @@
 /* =========================================================
    Kuhu Gupta: portfolio
-   Palette (unchanged from the original site):
-     green     rgb(100, 241, 105)
-     dark      rgb(0, 65, 61)
-     teal      rgb(0, 127, 115)
-     off-white seashell
-     grey      #ccc
+   Palette (sage version of the original green / off-white scheme):
+     sage       rgb(178, 201, 171)   header, highlights, accents
+     deep sage  rgb(84, 112, 88)     alternate section background
+     dark       rgb(38, 58, 46)      text on light backgrounds
+     off-white  seashell
+     grey       #ccc
    Sections alternate off-white / green (teal); every component
    reads its colours from the section it sits in.
    ========================================================= */
 :root{
-    --green: rgb(100, 241, 105);
-    --dark: rgb(0, 65, 61);
-    --teal: rgb(0, 127, 115);
+    --green: rgb(178, 201, 171);
+    --dark: rgb(38, 58, 46);
+    --teal: rgb(84, 112, 88);
     --paper: seashell;
     --grey: #ccc;
     --bar: 60px;
@@ -342,10 +342,10 @@ a{ color: inherit; }
     border-radius: 16px;
     border-top: 6px solid var(--green);
     padding: 16px 18px 18px;
-    box-shadow: 0 10px 24px rgba(0, 65, 61, 0.25);
+    box-shadow: 0 10px 24px rgba(38, 58, 46, 0.25);
     transition: transform .25s ease, box-shadow .25s ease;
 }
-.card:hover{ transform: translateY(-5px); box-shadow: 0 16px 32px rgba(0, 65, 61, 0.35); }
+.card:hover{ transform: translateY(-5px); box-shadow: 0 16px 32px rgba(38, 58, 46, 0.35); }
 .card-num{
     position: absolute;
     top: 8px; right: 14px;
@@ -487,6 +487,12 @@ a{ color: inherit; }
     .skills{ gap: 18px 30px; }
     .skill{ height: 42px; min-width: 42px; padding: 0 11px; }
     .contact-sub{ margin-bottom: 20px; }
+    .intro{ font-size: 20px; }
+    .about-text p{ margin-bottom: 10px; font-size: 15px; line-height: 1.5; }
+    .offclock{ padding-top: 10px; font-size: 14px; }
+    .offclock p{ margin-bottom: 8px; }
+    .about-side{ gap: 10px; }
+    .edu-card{ padding: 10px 14px; }
     .footer{ margin-top: 28px; }
 }
 
@@ -538,17 +544,30 @@ a{ color: inherit; }
     flex: none;
 }
 @keyframes pulse{
-    0%{ box-shadow: 0 0 0 0 rgba(100, 241, 105, .7); }
-    70%{ box-shadow: 0 0 0 10px rgba(100, 241, 105, 0); }
-    100%{ box-shadow: 0 0 0 0 rgba(100, 241, 105, 0); }
+    0%{ box-shadow: 0 0 0 0 rgba(178, 201, 171, .7); }
+    70%{ box-shadow: 0 0 0 10px rgba(178, 201, 171, 0); }
+    100%{ box-shadow: 0 0 0 0 rgba(178, 201, 171, 0); }
 }
 .offclock{
-    display: flex;
-    gap: 10px;
-    align-items: flex-start;
     border-top: 1.5px dashed var(--box-line);
     padding-top: 14px;
     font-size: 15px;
 }
-.offclock i{ color: var(--accent); font-size: 20px; margin-top: 2px; }
+.offclock p{ display: flex; gap: 10px; align-items: flex-start; margin-bottom: 10px; }
+.offclock p i{ color: var(--accent); font-size: 20px; margin-top: 2px; }
+.interests{ display: flex; flex-wrap: wrap; gap: 8px; padding-left: 30px; }
+.interests li{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    background: var(--box-bg);
+    color: var(--box-fg);
+    border-radius: 999px;
+    padding: 4px 12px 4px 8px;
+    transition: transform .2s, background-color .2s;
+}
+.interests li i{ color: var(--teal); font-size: 15px; }
+.interests li:hover{ transform: translateY(-2px); background: var(--green); }
 @media (prefers-reduced-motion: reduce){ .now-dot{ animation: none; } }
