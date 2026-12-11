@@ -4,215 +4,298 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kuhu Gupta</title>
+    <meta name="description" content="Kuhu Gupta: Data Science graduate building AI-powered analytics and web applications.">
     <link rel="icon" type="image/x-icon" href="/asset/images/K.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,800;1,900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/font/lucide.css">
     <link rel="stylesheet" href="/asset/css/styles.css">
 </head>
 <body>
-    <div class="container">
-        <div class="row header">
-            <div class="box">
-               <h1> Kuhu Gupta </h1>
-            </div>
-            <nav class="box nav">
-                    <a href="#Home">Home</a>
-                    <a href="#About">About</a>
-                    <a href="#Experience">Experience</a>
-                    <a href="#Services">Services</a>
-                    <a href="#Projects">Projects</a>
-                    <a href="#Contacts">Contact</a>
-            </nav>
-        </div>
-        <section class="page" id="Home">
-        <div class="row1">
-            <div>
-                <h1> Kuhu Gupta </h1>
-                <h2> Data Science Graduate</h2>
-            </div>
-            <div>
-                <img src="asset/images/illustrations/hero-dashboard.svg" alt="Laptop showing a data analytics dashboard">
-            </div>
-        </div>
-        </section>
-        <section class="page page-dark" id="About">
-        <div class="row2">
-            <div class="image-container">
-                <h1> About Me </h1> <br>
-                <p> My name is Kuhu. I am a Data Science graduate with a Master of Technology and Design (Data Science) from the Singapore University of Technology and Design, and a B.Tech in Artificial Intelligence from Mahindra University (Ecole Centrale School of Engineering). I have a strong foundation in data analytics, machine learning and applied AI, and I am currently building AI-powered web applications using Next.js and Claude. I enjoy structuring complex problems, building end-to-end ML pipelines, and communicating findings clearly to both technical and non-technical audiences. Along the way I have worked as an IT Intern at Emami Ltd., an Agentic AI Project Intern and BA Intern at SalesCode.ai, a Teaching Assistant for Optimization at SUTD, and a Trainee at Honda Motorcycle and Scooter India. </p>
-                <br>
-                <h1> Technical Skills </h1>
-                <p> I work across the full data and AI stack: Python (Pandas, scikit-learn, FastAPI), MySQL and C++ for programming; machine learning, NLP, computer vision, GANs, XGBoost and DistilBERT for modelling; data cleaning, EDA, pipeline development, dashboarding and KPI reporting for analytics; and Next.js, ReactJS, Node.js, HTML, CSS and Claude API integration for building web apps. Day to day I use Jupyter, GitHub, VS Code, Figma, MATLAB, Claude and ChatGPT.</p>
-                    <img src="asset/images/cpp.png">
-                    <img src="asset/images/python.png">
-                    <img src="asset/images/css.png">
-                    <img src="asset/images/html.png">
-                    <img src="asset/images/mysql.png">
-                    <img src="asset/images/matlab.jpg">
-                    <img src="asset/images/react.png">
-                    <img src="asset/images/node.png">
-            </div>
-            <div>
-                <img src="asset/images/illustrations/about-ai.svg" alt="Graduation cap above a neural network">
-            </div>
-        </div>
-         
-        </section>
-        <section class="page" id="Experience">
-        <div class="row3">
-            <div>
-                <h1> Experience</h1> <br> <br> <br>
-                <h2> Where Have I Worked?</h2>
-            </div>
-            <div>
-                <img src="asset/images/illustrations/experience-timeline.svg" alt="Career timeline with milestones">
-            </div>
-        </div>
-        <div class="row4">
-            <div class="box1">
-                <h3>Emami Ltd.</h3>
-                <p><em>Information Technology Intern · 10/2026 – Present · Remote (India)</em></p> <br>
-                <p>Contributing to the IT team building and maintaining the Emami Analytics Hub, a Next.js-based enterprise analytics platform serving 98 dashboards across Sales, Finance, Supply Chain, HR and R&amp;D, powered by 65M+ sales records, ~70 Python microservices on Azure, and Claude AI for natural-language data queries.</p>
-            </div>
-            <div class="box1">
-                <h3>Singapore University of Technology and Design</h3>
-                <p><em>Teaching Assistant, Optimization (ESD) · 01/2026 – 05/2026 · Singapore</em></p> <br>
-                <p>Supported the course instructor with class facilitation, tutoring, student consultations, course preparation and grading, providing up to 13 hours per week of academic support in optimization methodologies.</p>
-            </div>
-            <div class="box1">
-                <h3>SalesCode.ai</h3>
-                <p><em>Agentic AI Project Intern · 12/2025 – 01/2026 · Singapore; India (Online)</em></p> <br>
-                <p>Contributed to requirements gathering and design of agentic AI workflows, and supported production delivery from scoping through implementation in a cross-functional remote team.</p>
-            </div>
-        </div>
-        <div class="row4">
-            <div class="box1">
-                <h3>SalesCode.ai</h3>
-                <p><em>BA (Projects/Product) Intern · 06/2024 – 08/2024 · India</em></p> <br>
-                <p>Analysed product and map data for SFA and e-B2B platforms, identified data quality issues, and delivered findings to the product team to inform feature development decisions.</p>
-            </div>
-            <div class="box1">
-                <h3>Honda Motorcycle and Scooter India</h3>
-                <p><em>Trainee · 07/2023 – 08/2023 · India</em></p> <br>
-                <p>Delivered an Office 365 cloud migration project within the System Infrastructure &amp; Network Department, gaining exposure to enterprise IT operations and cross-team coordination.</p>
-            </div>
-        </div>
+    <div class="rail" aria-hidden="true"></div>
 
+    <header class="topbar">
+        <a class="brand" href="#Home" aria-live="polite"><span class="brand-text">// Home</span></a>
+        <nav class="nav" aria-label="Sections">
+            <a href="#About">About</a>
+            <a href="#Skills">Skills</a>
+            <a href="#Projects">Projects</a>
+            <a href="#Experience">Work History</a>
+            <a href="#Contacts">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="page hero" id="Home" data-title="// Home">
+            <div class="wrap">
+                <p class="status">[ OPEN_TO_ROLES ]</p>
+                <h1 class="name">Kuhu<br>Gupta</h1>
+                <p class="tagline">Singapore &bull; Data Science @ SUTD &bull; IT Intern @ Emami</p>
+                <p class="lede">Data Science graduate building AI-powered analytics and web applications.</p>
+                <div class="pills">
+                    <a class="pill" href="mailto:kuhumgupta@gmail.com"><i class="icon-mail" aria-hidden="true"></i>Email</a>
+                    <a class="pill" href="https://www.linkedin.com/in/kuhu-gupta-3b9886264/" target="_blank" rel="noopener"><i class="devicon-linkedin-plain" aria-hidden="true"></i>LinkedIn</a>
+                    <a class="pill" href="https://github.com/kuhu14" target="_blank" rel="noopener"><i class="devicon-github-original" aria-hidden="true"></i>GitHub</a>
+                </div>
+            </div>
         </section>
-        <section class="page" id="Services">
-        <div class="row3">
-            <div>
-                <h1> Services</h1> <br> <br> <br>
-                <h2> What Do I Provide?</h2> 
+
+        <!-- ABOUT -->
+        <section class="page" id="About" data-title="// About">
+            <div class="wrap">
+                <h2 class="label">// About</h2>
+                <div class="about">
+                    <figure class="portrait">
+                        <img src="asset/images/kuhu.jpg" alt="Portrait of Kuhu Gupta" width="640" height="800">
+                    </figure>
+                    <div class="about-text">
+                        <p class="hello">Hey, I'm Kuhu.</p>
+                        <p>Data Science graduate with a strong foundation in data analytics, machine learning and applied AI. I'm currently building AI-powered web applications with Next.js and Claude.</p>
+                        <p>I like structuring messy problems, building end-to-end ML pipelines, and explaining the results clearly to technical and non-technical audiences alike.</p>
+                        <ul class="edu">
+                            <li>
+                                <span class="edu-title">M.Tech &amp; Design (Data Science)</span>
+                                <span class="edu-meta">Singapore University of Technology and Design &middot; 2025 – 2026</span>
+                            </li>
+                            <li>
+                                <span class="edu-title">B.Tech (Artificial Intelligence)</span>
+                                <span class="edu-meta">Mahindra University, Ecole Centrale School of Engineering &middot; 2021 – 2025</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
             </div>
-            <div>
-                <img src="asset/images/illustrations/services-toolkit.svg" alt="Analytics, machine learning and web app icons">
-            </div>
-        </div>
-        <div class="row4">
-            <div class="box1"> 
-                <h3>Data Analytics &amp; Dashboards</h3> <br>
-                <p>
-                    Turning raw data into decisions: data cleaning, exploratory analysis, pipeline development, dashboarding and KPI reporting, with findings communicated clearly to technical and non-technical teams alike.
-                </p>
-            </div>
-            <div class="box1"> 
-                <h3>Machine Learning &amp; NLP</h3> <br>
-                <p>
-                    End-to-end ML pipelines, from feature engineering to evaluation and explainability, using XGBoost, DistilBERT, BERTopic, SHAP and deep learning models such as Transformer GANs.
-                </p>
-            </div>
-            <div class="box1"> 
-                <h3>AI-Powered Web Apps</h3> <br>
-                <p>
-                    Full-stack data products built with Next.js, React and the Claude API, from live analytics dashboards to natural-language data queries, using AI-assisted development to ship faster.
-                </p>
-            </div>
-        </div>  
         </section>
-        <section class="page page-dark" id="Projects">
-        <div class="row5">
-            <div>
-                <h1> Projects </h1> <br> <br> <br>
-                <h2> Here is a List of My Works</h2>
+
+        <!-- SKILLS -->
+        <section class="page page-dark" id="Skills" data-title="// Skills">
+            <div class="wrap">
+                <h2 class="label">// Skills</h2>
+                <div class="skills">
+                    <div class="skill-group">
+                        <h3>Programming</h3>
+                        <ul class="skill-icons">
+                            <li class="skill" tabindex="0"><i class="devicon-python-plain" aria-hidden="true"></i><span class="skill-name">Python</span></li>
+                            <li class="skill" tabindex="0"><i class="devicon-pandas-plain" aria-hidden="true"></i><span class="skill-name">Pandas</span></li>
+                            <li class="skill" tabindex="0"><i class="devicon-scikitlearn-plain" aria-hidden="true"></i><span class="skill-name">scikit-learn</span></li>
+                            <li class="skill" tabindex="0"><i class="devicon-fastapi-plain" aria-hidden="true"></i><span class="skill-name">FastAPI</span></li>
+                            <li class="skill" tabindex="0"><i class="devicon-mysql-plain" aria-hidden="true"></i><span class="skill-name">MySQL</span></li>
+                            <li class="skill" tabindex="0"><i class="devicon-cplusplus-plain" aria-hidden="true"></i><span class="skill-name">C++</span></li>
+                            <li class="skill" tabindex="0"><i class="devicon-react-original" aria-hidden="true"></i><span class="skill-name">ReactJS</span></li>
+                            <li class="skill" tabindex="0"><i class="devicon-nodejs-plain" aria-hidden="true"></i><span class="skill-name">Node.js</span></li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <h3>ML &amp; AI</h3>
+                        <ul class="skill-icons">
+                            <li class="skill" tabindex="0"><i class="icon-brain-circuit" aria-hidden="true"></i><span class="skill-name">Machine Learning</span></li>
+                            <li class="skill" tabindex="0"><i class="icon-message-square-text" aria-hidden="true"></i><span class="skill-name">NLP</span></li>
+                            <li class="skill" tabindex="0"><i class="icon-scan-eye" aria-hidden="true"></i><span class="skill-name">Computer Vision</span></li>
+                            <li class="skill" tabindex="0"><i class="icon-sparkles" aria-hidden="true"></i><span class="skill-name">GANs</span></li>
+                            <li class="skill" tabindex="0"><i class="icon-network" aria-hidden="true"></i><span class="skill-name">XGBoost</span></li>
+                            <li class="skill" tabindex="0"><i class="icon-languages" aria-hidden="true"></i><span class="skill-name">DistilBERT</span></li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Data &amp; Analytics</h3>
+                        <ul class="skill-icons">
+                            <li class="skill" tabindex="0"><i class="icon-eraser" aria-hidden="true"></i><span class="skill-name">Data Cleaning</span></li>
+                            <li class="skill" tabindex="0"><i class="icon-chart-scatter" aria-hidden="true"></i><span class="skill-name">EDA</span></li>
+                            <li class="skill" tabindex="0"><i class="icon-workflow" aria-hidden="true"></i><span class="skill-name">Pipelines</span></li>
+                            <li class="skill" tabindex="0"><i class="icon-layout-dashboard" aria-hidden="true"></i><span class="skill-name">Dashboarding</span></li>
+                            <li class="skill" tabindex="0"><i class="icon-gauge" aria-hidden="true"></i><span class="skill-name">KPI Reporting</span></li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Web Development</h3>
+                        <ul class="skill-icons">
+                            <li class="skill" tabindex="0"><i class="devicon-nextjs-plain" aria-hidden="true"></i><span class="skill-name">Next.js</span></li>
+                            <li class="skill" tabindex="0"><i class="devicon-react-original" aria-hidden="true"></i><span class="skill-name">ReactJS</span></li>
+                            <li class="skill" tabindex="0"><i class="devicon-html5-plain" aria-hidden="true"></i><span class="skill-name">HTML</span></li>
+                            <li class="skill" tabindex="0"><i class="devicon-css3-plain" aria-hidden="true"></i><span class="skill-name">CSS</span></li>
+                            <li class="skill" tabindex="0"><i class="icon-bot" aria-hidden="true"></i><span class="skill-name">Claude API</span></li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Tools</h3>
+                        <ul class="skill-icons">
+                            <li class="skill" tabindex="0"><i class="devicon-jupyter-plain" aria-hidden="true"></i><span class="skill-name">Jupyter</span></li>
+                            <li class="skill" tabindex="0"><i class="devicon-github-original" aria-hidden="true"></i><span class="skill-name">GitHub</span></li>
+                            <li class="skill" tabindex="0"><i class="devicon-vscode-plain" aria-hidden="true"></i><span class="skill-name">VS Code</span></li>
+                            <li class="skill" tabindex="0"><i class="devicon-figma-plain" aria-hidden="true"></i><span class="skill-name">Figma</span></li>
+                            <li class="skill" tabindex="0"><i class="devicon-matlab-plain" aria-hidden="true"></i><span class="skill-name">MATLAB</span></li>
+                            <li class="skill" tabindex="0"><i class="icon-message-circle" aria-hidden="true"></i><span class="skill-name">ChatGPT</span></li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Languages</h3>
+                        <ul class="tags"><li>English · Fluent</li><li>Hindi · Native</li><li>French · A2</li><li>Mandarin · Basic</li></ul>
+                    </div>
+                </div>
             </div>
-            <div>
-                <img src="asset/images/illustrations/projects-workspace.svg" alt="Code editor, model pipeline and results chart">
-            </div>
-        </div>
-        <div class="row6">
-            <div class="box2">
-                <h2>Project 1</h2> <br>
-                <h3>AI-Driven Customer Insights Engine</h3>
-                <p><em>Data Analyst · 06/2026 – 09/2026</em></p> <br>
-                <p>Built a four-model NLP and ML pipeline on 3,469 customer voice-of-customer responses: auto-labelling complaints (81.6% accuracy), predicting CSAT (MAE 0.48, R² = 0.77), clustering themes and routing cases, removing the need for manual verbatim analysis by CX teams.</p> <br>
-                <p><strong>Tools:</strong> Python, XGBoost, TF-IDF, DistilBERT, BERTopic, SHAP, FastAPI</p>
-            </div>
-            <div class="box2">
-                <h2>Project 2</h2> <br>
-                <h3>FMCG Analytics Dashboard</h3>
-                <p><em>Next.js Web App Developer · 09/2026 – Present</em></p> <br>
-                <p>Building a live FMCG retail sales, customer and inventory analytics dashboard using Next.js and Claude, exploring how LLM tools accelerate end-to-end data product delivery.</p> <br>
-                <p><strong>Tools:</strong> Next.js, Claude API, React, data visualisation</p>
-            </div>
-            <div class="box2">
-                <h2>Project 3</h2> <br>
-                <h3>AI-Augmented Strategic Decision-Making</h3>
-                <p><em>Researcher · 01/2026 – 04/2026</em></p> <br>
-                <p>Designed a decision-theoretic framework and crisis simulation (n = 60) to evaluate AI over-reliance under time pressure; identified "trust anchoring" as the primary driver of error in human-AI decision-making.</p> <br>
-                <p><strong>Tools:</strong> Python, statistical analysis, survey design</p>
-            </div>
-        </div>
-        <div class="row6">
-            <div class="box2">
-                <h2>Project 4</h2> <br>
-                <h3>Deep Learning for Cardiovascular Monitoring</h3>
-                <p><em>Research Lead · 02/2025 – 05/2025</em></p> <br>
-                <p>Developed a Transformer GAN architecture for ECG signal generation, achieving a Pearson correlation of 0.367 and demonstrating lower-cost alternatives to clinical cardiac monitoring equipment.</p> <br>
-                <p><strong>Tools:</strong> Python, Transformer GAN, Discrete Wavelet Transform, Jupyter</p>
-            </div>
-            <div class="box2">
-                <h2>Project 5</h2> <br>
-                <h3>LinkLine: Privacy-First Social Connectivity App</h3>
-                <p><em>UX/UI Designer &amp; Tester · 09/2025 – 12/2025</em></p> <br>
-                <p>Designed a privacy-first social platform for expats in Singapore using interest-based matching; conducted user research and iterative Figma prototyping to develop the core matching and privacy subsystems.</p> <br>
-                <p><strong>Tools:</strong> Figma, user research</p>
-            </div>
-            <div class="box2">
-                <h2>Project 6</h2> <br>
-                <h3>PlanSwift: College Event Management Platform</h3>
-                <p><em>UI/UX &amp; Data Developer · 01/2024 – 05/2024</em></p> <br>
-                <p>Built analytics dashboards for event performance monitoring (attendance, RSVP churn) and developed data pipelines and a user guide for student leadership, with a Python and MySQL backend.</p> <br>
-                <p><strong>Tools:</strong> Python, MySQL, ReactJS, HTML, CSS, Figma</p>
-            </div>
-        </div>
         </section>
-        <section class="page" id="Contacts">
-        <div class="row1">
-            <div>
-                <h1> Contacts </h1> <br><br><br>
-                <h2> Here's How to Reach Me </h2> <br><br><br> 
-                <img src="asset/images/illustrations/contact-connect.svg" alt="Envelope with chat and link icons">
+
+        <!-- PROJECTS -->
+        <section class="page" id="Projects" data-title="// Projects">
+            <div class="wrap">
+                <h2 class="label">// Selected Projects</h2>
+                <div class="projects">
+                    <article class="card">
+                        <p class="card-meta"><span>01</span> Data Analyst · 2026</p>
+                        <h3>AI-Driven Customer Insights Engine</h3>
+                        <p>Four-model NLP and ML pipeline over customer voice-of-customer responses: auto-labels complaints, predicts CSAT, clusters themes and routes cases, replacing manual verbatim analysis.</p>
+                        <ul class="tags"><li>Python</li><li>XGBoost</li><li>DistilBERT</li><li>BERTopic</li><li>SHAP</li><li>FastAPI</li></ul>
+                        <p class="stat">3,469 responses · 81.6% accuracy · R² 0.77</p>
+                    </article>
+                    <article class="card">
+                        <p class="card-meta"><span>02</span> Next.js Developer · Now</p>
+                        <h3>FMCG Analytics Dashboard</h3>
+                        <p>A live retail sales, customer and inventory analytics dashboard, exploring how LLM tools speed up end-to-end data product delivery.</p>
+                        <ul class="tags"><li>Next.js</li><li>React</li><li>Claude API</li><li>Data Viz</li></ul>
+                        <p class="stat">In progress · AI-assisted build</p>
+                    </article>
+                    <article class="card">
+                        <p class="card-meta"><span>03</span> Researcher · 2026</p>
+                        <h3>AI-Augmented Strategic Decision-Making</h3>
+                        <p>Decision-theoretic framework and crisis simulation evaluating AI over-reliance under time pressure. Identified "trust anchoring" as the main driver of error.</p>
+                        <ul class="tags"><li>Python</li><li>Statistics</li><li>Survey Design</li></ul>
+                        <p class="stat">n = 60 · crisis simulation</p>
+                    </article>
+                    <article class="card">
+                        <p class="card-meta"><span>04</span> Research Lead · 2025</p>
+                        <h3>Deep Learning for Cardiovascular Monitoring</h3>
+                        <p>Transformer GAN for ECG signal generation, demonstrating lower-cost alternatives to clinical cardiac monitoring equipment.</p>
+                        <ul class="tags"><li>Python</li><li>Transformer GAN</li><li>Wavelets</li><li>Jupyter</li></ul>
+                        <p class="stat">Pearson r = 0.367</p>
+                    </article>
+                    <article class="card">
+                        <p class="card-meta"><span>05</span> UX/UI Designer · 2025</p>
+                        <h3>LinkLine</h3>
+                        <p>A privacy-first social platform for expats in Singapore with interest-based matching, shaped by user research and iterative Figma prototyping.</p>
+                        <ul class="tags"><li>Figma</li><li>User Research</li></ul>
+                        <p class="stat"><a href="https://github.com/kuhu14/LinkLine" target="_blank" rel="noopener">View on GitHub ↗</a></p>
+                    </article>
+                    <article class="card">
+                        <p class="card-meta"><span>06</span> UI/UX &amp; Data · 2024</p>
+                        <h3>PlanSwift</h3>
+                        <p>College event management platform with analytics dashboards for attendance and RSVP churn, backed by Python and MySQL data pipelines.</p>
+                        <ul class="tags"><li>Python</li><li>MySQL</li><li>ReactJS</li><li>Figma</li></ul>
+                        <p class="stat">Attendance · RSVP churn</p>
+                    </article>
+                </div>
+                <a class="pill pill-wide" href="https://github.com/kuhu14" target="_blank" rel="noopener">See the rest of my work ↗</a>
             </div>
-            <div>
-                <div>
-                    <a href="https://wa.me/6583055199"><h3>WhatsApp</h3></a>
-                </div> <br><br><br>
-                <div>
-                    <a href="mailto:kuhumgupta@gmail.com"><h3>Email ID</h3></a>
-                </div> <br><br><br>
-                <div>
-                    <a href="https://www.linkedin.com/in/kuhu-gupta-3b9886264/"><h3>LinkedIn </h3></a>
-                </div> <br><br><br>
-                <div>
-                    <a href="https://github.com/kuhu14"><h3>GitHub</h3></a>
-                </div> <br><br><br>
-            </div>
-        </div> 
         </section>
-        <div class="row">
-            <div class="box">
-                <h4> &copy; 2026 Kuhu Gupta. All rights reserved. </h4>
+
+        <!-- WORK HISTORY -->
+        <section class="page page-dark" id="Experience" data-title="// Work History">
+            <div class="wrap">
+                <h2 class="label">// Work History</h2>
+                <ol class="history">
+                    <li>
+                        <div class="h-head"><h3><img class="logo" src="asset/images/logos/emami.png" alt="Emami logo" width="40" height="40">Emami Ltd.</h3><span class="h-date">10/2026 – Present</span></div>
+                        <p class="h-role">Information Technology Intern · Remote (India)</p>
+                        <p>Building and maintaining the Emami Analytics Hub, a Next.js enterprise platform with 98 dashboards across Sales, Finance, Supply Chain, HR and R&amp;D, powered by 65M+ sales records and ~70 Python microservices on Azure.</p>
+                        <p class="h-stack">Stack: Next.js · Python · Azure · Claude AI</p>
+                    </li>
+                    <li>
+                        <div class="h-head"><h3><img class="logo" src="asset/images/logos/sutd.png" alt="SUTD logo" width="40" height="40">Singapore University of Technology and Design</h3><span class="h-date">01/2026 – 05/2026</span></div>
+                        <p class="h-role">Teaching Assistant, Optimization (ESD) · Singapore</p>
+                        <p>Supported the instructor with class facilitation, tutoring, consultations, course preparation and grading, up to 13 hours a week.</p>
+                    </li>
+                    <li>
+                        <div class="h-head"><h3><img class="logo" src="asset/images/logos/salescode.png" alt="SalesCode.ai logo" width="40" height="40">SalesCode.ai</h3><span class="h-date">12/2025 – 01/2026</span></div>
+                        <p class="h-role">Agentic AI Project Intern · Singapore / India (Online)</p>
+                        <p>Requirements gathering and design of agentic AI workflows; supported delivery from scoping through implementation in a cross-functional remote team.</p>
+                    </li>
+                    <li>
+                        <div class="h-head"><h3><img class="logo" src="asset/images/logos/salescode.png" alt="SalesCode.ai logo" width="40" height="40">SalesCode.ai</h3><span class="h-date">06/2024 – 08/2024</span></div>
+                        <p class="h-role">BA (Projects/Product) Intern · India</p>
+                        <p>Analysed product and map data for SFA and e-B2B platforms, surfacing data quality issues that informed feature decisions.</p>
+                    </li>
+                    <li>
+                        <div class="h-head"><h3><img class="logo" src="asset/images/logos/honda.png" alt="Honda logo" width="40" height="40">Honda Motorcycle &amp; Scooter India</h3><span class="h-date">07/2023 – 08/2023</span></div>
+                        <p class="h-role">Trainee · India</p>
+                        <p>Delivered an Office 365 cloud migration within the System Infrastructure &amp; Network Department.</p>
+                    </li>
+                </ol>
+                <p class="awards"><strong>Awards:</strong> 2nd Place, Hult Prize (Mahindra University, 2022) &middot; 3rd Place, On Chante Hé! French Song Competition (Alliance Française, 2023)</p>
             </div>
-        </div>
-    </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="page" id="Contacts" data-title="// Contact">
+            <div class="wrap contact">
+                <h2 class="label">// Get in touch</h2>
+                <p class="contact-line">Open to data analytics, AI and technology roles. The fastest way to reach me is email.</p>
+                <div class="pills">
+                    <a class="pill" href="mailto:kuhumgupta@gmail.com"><i class="icon-mail" aria-hidden="true"></i>Email</a>
+                    <a class="pill" href="https://www.linkedin.com/in/kuhu-gupta-3b9886264/" target="_blank" rel="noopener"><i class="devicon-linkedin-plain" aria-hidden="true"></i>LinkedIn</a>
+                    <a class="pill" href="https://github.com/kuhu14" target="_blank" rel="noopener"><i class="devicon-github-original" aria-hidden="true"></i>GitHub</a>
+                    <a class="pill" href="https://wa.me/6583055199" target="_blank" rel="noopener"><i class="icon-message-circle" aria-hidden="true"></i>WhatsApp</a>
+                </div>
+                <footer class="footer">&copy; 2026 Kuhu Gupta</footer>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Fade sections in as they scroll into view
+        (function () {
+            if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            var els = document.querySelectorAll('.label, .about, .skills, .card, .history li, .contact-line');
+            els.forEach(function (el) { el.classList.add('reveal'); });
+            var io = new IntersectionObserver(function (entries) {
+                entries.forEach(function (e) {
+                    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+                });
+            }, { threshold: 0.1 });
+            els.forEach(function (el) { io.observe(el); });
+        })();
+        // Top-bar title follows the section on screen, with a roll animation
+        (function () {
+            var brand = document.querySelector('.brand-text');
+            var links = document.querySelectorAll('.nav a');
+            var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+            var current = 'Home', timer;
+            function show(id, title) {
+                if (id === current) return;
+                current = id;
+                links.forEach(function (a) {
+                    var on = a.getAttribute('href') === '#' + id;
+                    a.classList.toggle('active', on);
+                    if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+                });
+                if (reduce) { brand.textContent = title; return; }
+                clearTimeout(timer);
+                brand.classList.add('roll-out');
+                timer = setTimeout(function () {
+                    brand.textContent = title;
+                    brand.classList.remove('roll-out');
+                    brand.classList.add('roll-in');
+                    void brand.offsetWidth;
+                    brand.classList.remove('roll-in');
+                }, 180);
+            }
+            var sections = document.querySelectorAll('section[data-title]');
+            var ticking = false;
+            function update() {
+                ticking = false;
+                var line = innerHeight * 0.35, pick = sections[0];
+                sections.forEach(function (sec) { if (sec.getBoundingClientRect().top <= line) pick = sec; });
+                if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) pick = sections[sections.length - 1];
+                show(pick.id, pick.dataset.title);
+            }
+            addEventListener('scroll', function () {
+                if (!ticking) { ticking = true; setTimeout(update, 60); }
+            }, { passive: true });
+            addEventListener('resize', update);
+            addEventListener('hashchange', function () { setTimeout(update, 60); });
+            update();
+        })();
+    </script>
 </body>
 </html>
