@@ -433,7 +433,9 @@ a{ color: inherit; }
     white-space: nowrap;
 }
 .h-role{ font-family: var(--mono); font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.03em; color: var(--teal); margin: 2px 0 4px; }
-.h-body > p:last-child{ font-size: 14px; line-height: 1.5; }
+.h-body > p:not(.h-role){ font-size: 14px; line-height: 1.5; }
+.h-link{ display: inline-flex; align-items: center; gap: 6px; margin-top: 6px; font-size: 13px; font-weight: 600; text-decoration: none; border-bottom: 2px solid var(--green); }
+.h-link:hover{ border-color: var(--dark); }
 
 /* ---------- Contact ---------- */
 .contact-line{
@@ -505,7 +507,8 @@ a{ color: inherit; }
     .history{ gap: 10px; }
     .history li{ padding: 10px 14px; grid-template-columns: 40px 1fr; gap: 12px; }
     .logo{ width: 40px; height: 40px; padding: 4px; }
-    .h-body > p:last-child{ font-size: 13px; line-height: 1.4; }
+    .h-body > p:not(.h-role){ font-size: 13px; line-height: 1.4; }
+    .h-link{ margin-top: 3px; font-size: 12.5px; }
     .skills{ gap: 18px 30px; }
     .skill{ height: 42px; min-width: 42px; padding: 0 11px; }
     .contact-sub{ margin-bottom: 20px; }
@@ -559,7 +562,7 @@ a{ color: inherit; }
 }
 .now:has(+ .now){ margin-bottom: 8px; }
 .now-done i{ width: 10px; display: flex; justify-content: center; color: var(--teal); font-size: 16px; flex: none; }
-.now-done a{ text-decoration: underline; text-decoration-color: var(--green); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.now a, .now-done a{ text-decoration: underline; text-decoration-color: var(--green); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .now-done a:hover{ text-decoration-color: var(--dark); }
 .now-dot{
     width: 10px; height: 10px;
