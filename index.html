@@ -8,62 +8,88 @@
     <link rel="icon" type="image/x-icon" href="/asset/images/K.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,800;1,900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/font/lucide.css">
     <link rel="stylesheet" href="/asset/css/styles.css">
 </head>
 <body>
-    <div class="rail" aria-hidden="true"></div>
-
     <header class="topbar">
-        <a class="brand" href="#Home" aria-live="polite"><span class="brand-text">// Home</span></a>
+        <a class="brand" href="#Home">
+            <span class="monogram" aria-hidden="true">KG</span>
+            <span class="brand-window" aria-live="polite"><span class="brand-text">Home</span></span>
+        </a>
         <nav class="nav" aria-label="Sections">
             <a href="#About">About</a>
             <a href="#Skills">Skills</a>
             <a href="#Projects">Projects</a>
-            <a href="#Experience">Work History</a>
+            <a href="#Experience">Experience</a>
             <a href="#Contacts">Contact</a>
         </nav>
     </header>
 
     <main>
         <!-- HERO -->
-        <section class="page hero" id="Home" data-title="// Home">
-            <div class="wrap">
-                <p class="status">[ OPEN_TO_ROLES ]</p>
-                <h1 class="name">Kuhu<br>Gupta</h1>
-                <p class="tagline">Singapore &bull; Data Science @ SUTD &bull; IT Intern @ Emami</p>
-                <p class="lede">Data Science graduate building AI-powered analytics and web applications.</p>
-                <div class="pills">
-                    <a class="pill" href="mailto:kuhumgupta@gmail.com"><i class="icon-mail" aria-hidden="true"></i>Email</a>
-                    <a class="pill" href="https://www.linkedin.com/in/kuhu-gupta-3b9886264/" target="_blank" rel="noopener"><i class="devicon-linkedin-plain" aria-hidden="true"></i>LinkedIn</a>
-                    <a class="pill" href="https://github.com/kuhu14" target="_blank" rel="noopener"><i class="devicon-github-original" aria-hidden="true"></i>GitHub</a>
+        <section class="page hero" id="Home" data-title="Home">
+            <div class="wrap hero-grid">
+                <div class="hero-copy">
+                    <p class="hi">Hi, I'm</p>
+                    <h1 class="name">Kuhu <span class="mark">Gupta</span></h1>
+                    <p class="role">I turn data into
+                        <span class="rotator" aria-live="polite"><span class="rotator-word">dashboards</span></span>
+                    </p>
+                    <p class="lede">Data Science graduate (SUTD) and IT intern at Emami, building AI-powered analytics and web applications in Singapore.</p>
+                    <div class="btns">
+                        <a class="btn btn-solid" href="#Projects"><i class="icon-arrow-down-right" aria-hidden="true"></i>See my work</a>
+                        <a class="btn" href="#Contacts"><i class="icon-mail" aria-hidden="true"></i>Get in touch</a>
+                    </div>
+                    <dl class="kpis">
+                        <div class="kpi"><dt>Roles</dt><dd data-count="5">5</dd></div>
+                        <div class="kpi"><dt>Projects</dt><dd data-count="6">6</dd></div>
+                        <div class="kpi"><dt>Responses analysed</dt><dd data-count="3469">3,469</dd></div>
+                        <div class="kpi"><dt>Dashboards supported</dt><dd data-count="98">98</dd></div>
+                    </dl>
                 </div>
+                <figure class="hero-photo">
+                    <div class="blob">
+                        <img src="asset/images/kuhu.jpg" alt="Portrait of Kuhu Gupta" width="640" height="800">
+                    </div>
+                    <figcaption class="badge"><i class="icon-map-pin" aria-hidden="true"></i>Singapore</figcaption>
+                </figure>
             </div>
         </section>
 
         <!-- ABOUT -->
-        <section class="page" id="About" data-title="// About">
+        <section class="page page-dark" id="About" data-title="About me">
             <div class="wrap">
-                <h2 class="label">// About</h2>
+                <h2 class="heading"><span class="num">01</span>About me</h2>
                 <div class="about">
-                    <figure class="portrait">
-                        <img src="asset/images/kuhu.jpg" alt="Portrait of Kuhu Gupta" width="640" height="800">
-                    </figure>
                     <div class="about-text">
-                        <p class="hello">Hey, I'm Kuhu.</p>
-                        <p>Data Science graduate with a strong foundation in data analytics, machine learning and applied AI. I'm currently building AI-powered web applications with Next.js and Claude.</p>
-                        <p>I like structuring messy problems, building end-to-end ML pipelines, and explaining the results clearly to technical and non-technical audiences alike.</p>
-                        <ul class="edu">
-                            <li>
-                                <span class="edu-title">M.Tech &amp; Design (Data Science)</span>
-                                <span class="edu-meta">Singapore University of Technology and Design &middot; 2025 – 2026</span>
-                            </li>
-                            <li>
-                                <span class="edu-title">B.Tech (Artificial Intelligence)</span>
-                                <span class="edu-meta">Mahindra University, Ecole Centrale School of Engineering &middot; 2021 – 2025</span>
-                            </li>
+                        <p class="intro">I'm a Data Science graduate with a strong foundation in data analytics, machine learning and applied AI.</p>
+                        <p>Right now I'm building AI-powered web applications with Next.js and Claude, and helping maintain an enterprise analytics platform at Emami.</p>
+                        <p>I enjoy structuring messy problems, building end-to-end ML pipelines, and explaining results clearly to technical and non-technical audiences alike.</p>
+                    </div>
+                    <div class="about-side">
+                        <article class="edu-card">
+                            <i class="icon-graduation-cap" aria-hidden="true"></i>
+                            <div>
+                                <h3>M.Tech &amp; Design (Data Science)</h3>
+                                <p>Singapore University of Technology and Design</p>
+                                <span class="when">2025 – 2026</span>
+                            </div>
+                        </article>
+                        <article class="edu-card">
+                            <i class="icon-graduation-cap" aria-hidden="true"></i>
+                            <div>
+                                <h3>B.Tech (Artificial Intelligence)</h3>
+                                <p>Mahindra University, Ecole Centrale School of Engineering</p>
+                                <span class="when">2021 – 2025</span>
+                            </div>
+                        </article>
+                        <ul class="facts">
+                            <li><i class="icon-languages" aria-hidden="true"></i>English (fluent), Hindi (native), French (A2), Mandarin (basic)</li>
+                            <li><i class="icon-trophy" aria-hidden="true"></i>2nd place, Hult Prize at Mahindra University (2022)</li>
+                            <li><i class="icon-music" aria-hidden="true"></i>3rd place, On Chante Hé! French song competition (2023)</li>
                         </ul>
                     </div>
                 </div>
@@ -71,9 +97,10 @@
         </section>
 
         <!-- SKILLS -->
-        <section class="page page-dark" id="Skills" data-title="// Skills">
+        <section class="page" id="Skills" data-title="Skills">
             <div class="wrap">
-                <h2 class="label">// Skills</h2>
+                <h2 class="heading"><span class="num">02</span>Skills</h2>
+                <p class="hint">Hover over an icon to see what it is.</p>
                 <div class="skills">
                     <div class="skill-group">
                         <h3>Programming</h3>
@@ -130,124 +157,148 @@
                             <li class="skill" tabindex="0"><i class="icon-message-circle" aria-hidden="true"></i><span class="skill-name">ChatGPT</span></li>
                         </ul>
                     </div>
-                    <div class="skill-group">
-                        <h3>Languages</h3>
-                        <ul class="tags"><li>English · Fluent</li><li>Hindi · Native</li><li>French · A2</li><li>Mandarin · Basic</li></ul>
-                    </div>
                 </div>
             </div>
         </section>
 
         <!-- PROJECTS -->
-        <section class="page" id="Projects" data-title="// Projects">
+        <section class="page page-dark" id="Projects" data-title="Projects">
             <div class="wrap">
-                <h2 class="label">// Selected Projects</h2>
+                <h2 class="heading"><span class="num">03</span>Projects</h2>
                 <div class="projects">
                     <article class="card">
-                        <p class="card-meta"><span>01</span> Data Analyst · 2026</p>
+                        <span class="card-num" aria-hidden="true">01</span>
+                        <p class="card-meta">Data Analyst · 2026</p>
                         <h3>AI-Driven Customer Insights Engine</h3>
-                        <p>Four-model NLP and ML pipeline over customer voice-of-customer responses: auto-labels complaints, predicts CSAT, clusters themes and routes cases, replacing manual verbatim analysis.</p>
+                        <p class="card-desc">Four-model NLP and ML pipeline over 3,469 customer responses: auto-labels complaints, predicts CSAT, clusters themes and routes cases.</p>
+                        <div class="metric"><strong>81.6%</strong><span>labelling accuracy · R² 0.77 on CSAT</span></div>
                         <ul class="tags"><li>Python</li><li>XGBoost</li><li>DistilBERT</li><li>BERTopic</li><li>SHAP</li><li>FastAPI</li></ul>
-                        <p class="stat">3,469 responses · 81.6% accuracy · R² 0.77</p>
                     </article>
                     <article class="card">
-                        <p class="card-meta"><span>02</span> Next.js Developer · Now</p>
+                        <span class="card-num" aria-hidden="true">02</span>
+                        <p class="card-meta">Next.js Developer · Now</p>
                         <h3>FMCG Analytics Dashboard</h3>
-                        <p>A live retail sales, customer and inventory analytics dashboard, exploring how LLM tools speed up end-to-end data product delivery.</p>
+                        <p class="card-desc">A live retail sales, customer and inventory dashboard, exploring how LLM tools speed up end-to-end data product delivery.</p>
+                        <div class="metric"><strong>Live</strong><span>in progress · AI-assisted build</span></div>
                         <ul class="tags"><li>Next.js</li><li>React</li><li>Claude API</li><li>Data Viz</li></ul>
-                        <p class="stat">In progress · AI-assisted build</p>
                     </article>
                     <article class="card">
-                        <p class="card-meta"><span>03</span> Researcher · 2026</p>
+                        <span class="card-num" aria-hidden="true">03</span>
+                        <p class="card-meta">Researcher · 2026</p>
                         <h3>AI-Augmented Strategic Decision-Making</h3>
-                        <p>Decision-theoretic framework and crisis simulation evaluating AI over-reliance under time pressure. Identified "trust anchoring" as the main driver of error.</p>
+                        <p class="card-desc">Decision-theoretic framework and crisis simulation on AI over-reliance under time pressure. Found "trust anchoring" drives most errors.</p>
+                        <div class="metric"><strong>n = 60</strong><span>participants in the crisis simulation</span></div>
                         <ul class="tags"><li>Python</li><li>Statistics</li><li>Survey Design</li></ul>
-                        <p class="stat">n = 60 · crisis simulation</p>
                     </article>
                     <article class="card">
-                        <p class="card-meta"><span>04</span> Research Lead · 2025</p>
+                        <span class="card-num" aria-hidden="true">04</span>
+                        <p class="card-meta">Research Lead · 2025</p>
                         <h3>Deep Learning for Cardiovascular Monitoring</h3>
-                        <p>Transformer GAN for ECG signal generation, demonstrating lower-cost alternatives to clinical cardiac monitoring equipment.</p>
+                        <p class="card-desc">Transformer GAN for ECG signal generation, pointing to lower-cost alternatives to clinical cardiac monitoring equipment.</p>
+                        <div class="metric"><strong>r = 0.367</strong><span>Pearson correlation on generated ECG</span></div>
                         <ul class="tags"><li>Python</li><li>Transformer GAN</li><li>Wavelets</li><li>Jupyter</li></ul>
-                        <p class="stat">Pearson r = 0.367</p>
                     </article>
                     <article class="card">
-                        <p class="card-meta"><span>05</span> UX/UI Designer · 2025</p>
+                        <span class="card-num" aria-hidden="true">05</span>
+                        <p class="card-meta">UX/UI Designer · 2025</p>
                         <h3>LinkLine</h3>
-                        <p>A privacy-first social platform for expats in Singapore with interest-based matching, shaped by user research and iterative Figma prototyping.</p>
+                        <p class="card-desc">Privacy-first social platform for expats in Singapore with interest-based matching, shaped by user research and Figma prototyping.</p>
+                        <div class="metric"><a href="https://github.com/kuhu14/LinkLine" target="_blank" rel="noopener"><strong>GitHub <i class="icon-arrow-up-right" aria-hidden="true"></i></strong></a><span>view the repository</span></div>
                         <ul class="tags"><li>Figma</li><li>User Research</li></ul>
-                        <p class="stat"><a href="https://github.com/kuhu14/LinkLine" target="_blank" rel="noopener">View on GitHub ↗</a></p>
                     </article>
                     <article class="card">
-                        <p class="card-meta"><span>06</span> UI/UX &amp; Data · 2024</p>
+                        <span class="card-num" aria-hidden="true">06</span>
+                        <p class="card-meta">UI/UX &amp; Data · 2024</p>
                         <h3>PlanSwift</h3>
-                        <p>College event management platform with analytics dashboards for attendance and RSVP churn, backed by Python and MySQL data pipelines.</p>
+                        <p class="card-desc">College event management platform with dashboards for attendance and RSVP churn, backed by Python and MySQL pipelines.</p>
+                        <div class="metric"><strong>Events</strong><span>attendance &amp; RSVP-churn analytics</span></div>
                         <ul class="tags"><li>Python</li><li>MySQL</li><li>ReactJS</li><li>Figma</li></ul>
-                        <p class="stat">Attendance · RSVP churn</p>
                     </article>
                 </div>
-                <a class="pill pill-wide" href="https://github.com/kuhu14" target="_blank" rel="noopener">See the rest of my work ↗</a>
+                <a class="more" href="https://github.com/kuhu14" target="_blank" rel="noopener">More on my GitHub <i class="icon-arrow-right" aria-hidden="true"></i></a>
             </div>
         </section>
 
-        <!-- WORK HISTORY -->
-        <section class="page page-dark" id="Experience" data-title="// Work History">
+        <!-- EXPERIENCE -->
+        <section class="page" id="Experience" data-title="Experience">
             <div class="wrap">
-                <h2 class="label">// Work History</h2>
+                <h2 class="heading"><span class="num">04</span>Experience</h2>
                 <ol class="history">
                     <li>
-                        <div class="h-head"><h3><img class="logo" src="asset/images/logos/emami.png" alt="Emami logo" width="40" height="40">Emami Ltd.</h3><span class="h-date">10/2026 – Present</span></div>
-                        <p class="h-role">Information Technology Intern · Remote (India)</p>
-                        <p>Building and maintaining the Emami Analytics Hub, a Next.js enterprise platform with 98 dashboards across Sales, Finance, Supply Chain, HR and R&amp;D, powered by 65M+ sales records and ~70 Python microservices on Azure.</p>
-                        <p class="h-stack">Stack: Next.js · Python · Azure · Claude AI</p>
+                        <img class="logo" src="asset/images/logos/emami.png" alt="Emami logo" width="40" height="40">
+                        <div class="h-body">
+                            <div class="h-head"><h3>Emami Ltd.</h3><span class="h-date">10/2026 – Present</span></div>
+                            <p class="h-role">Information Technology Intern · Remote (India)</p>
+                            <p>Building and maintaining the Emami Analytics Hub, a Next.js enterprise platform with 98 dashboards across Sales, Finance, Supply Chain, HR and R&amp;D, powered by 65M+ sales records and ~70 Python microservices on Azure.</p>
+                        </div>
                     </li>
                     <li>
-                        <div class="h-head"><h3><img class="logo" src="asset/images/logos/sutd.png" alt="SUTD logo" width="40" height="40">Singapore University of Technology and Design</h3><span class="h-date">01/2026 – 05/2026</span></div>
-                        <p class="h-role">Teaching Assistant, Optimization (ESD) · Singapore</p>
-                        <p>Supported the instructor with class facilitation, tutoring, consultations, course preparation and grading, up to 13 hours a week.</p>
+                        <img class="logo" src="asset/images/logos/sutd.png" alt="SUTD logo" width="40" height="40">
+                        <div class="h-body">
+                            <div class="h-head"><h3>Singapore University of Technology and Design</h3><span class="h-date">01/2026 – 05/2026</span></div>
+                            <p class="h-role">Teaching Assistant, Optimization (ESD) · Singapore</p>
+                            <p>Supported the instructor with class facilitation, tutoring, consultations, course preparation and grading, up to 13 hours a week.</p>
+                        </div>
                     </li>
                     <li>
-                        <div class="h-head"><h3><img class="logo" src="asset/images/logos/salescode.png" alt="SalesCode.ai logo" width="40" height="40">SalesCode.ai</h3><span class="h-date">12/2025 – 01/2026</span></div>
-                        <p class="h-role">Agentic AI Project Intern · Singapore / India (Online)</p>
-                        <p>Requirements gathering and design of agentic AI workflows; supported delivery from scoping through implementation in a cross-functional remote team.</p>
+                        <img class="logo" src="asset/images/logos/salescode.png" alt="SalesCode.ai logo" width="40" height="40">
+                        <div class="h-body">
+                            <div class="h-head"><h3>SalesCode.ai</h3><span class="h-date">12/2025 – 01/2026</span></div>
+                            <p class="h-role">Agentic AI Project Intern · Singapore / India (Online)</p>
+                            <p>Requirements gathering and design of agentic AI workflows; supported delivery from scoping through implementation in a cross-functional remote team.</p>
+                        </div>
                     </li>
                     <li>
-                        <div class="h-head"><h3><img class="logo" src="asset/images/logos/salescode.png" alt="SalesCode.ai logo" width="40" height="40">SalesCode.ai</h3><span class="h-date">06/2024 – 08/2024</span></div>
-                        <p class="h-role">BA (Projects/Product) Intern · India</p>
-                        <p>Analysed product and map data for SFA and e-B2B platforms, surfacing data quality issues that informed feature decisions.</p>
+                        <img class="logo" src="asset/images/logos/salescode.png" alt="SalesCode.ai logo" width="40" height="40">
+                        <div class="h-body">
+                            <div class="h-head"><h3>SalesCode.ai</h3><span class="h-date">06/2024 – 08/2024</span></div>
+                            <p class="h-role">BA (Projects/Product) Intern · India</p>
+                            <p>Analysed product and map data for SFA and e-B2B platforms, surfacing data quality issues that informed feature decisions.</p>
+                        </div>
                     </li>
                     <li>
-                        <div class="h-head"><h3><img class="logo" src="asset/images/logos/honda.png" alt="Honda logo" width="40" height="40">Honda Motorcycle &amp; Scooter India</h3><span class="h-date">07/2023 – 08/2023</span></div>
-                        <p class="h-role">Trainee · India</p>
-                        <p>Delivered an Office 365 cloud migration within the System Infrastructure &amp; Network Department.</p>
+                        <img class="logo" src="asset/images/logos/honda.png" alt="Honda logo" width="40" height="40">
+                        <div class="h-body">
+                            <div class="h-head"><h3>Honda Motorcycle &amp; Scooter India</h3><span class="h-date">07/2023 – 08/2023</span></div>
+                            <p class="h-role">Trainee · India</p>
+                            <p>Delivered an Office 365 cloud migration within the System Infrastructure &amp; Network Department.</p>
+                        </div>
                     </li>
                 </ol>
-                <p class="awards"><strong>Awards:</strong> 2nd Place, Hult Prize (Mahindra University, 2022) &middot; 3rd Place, On Chante Hé! French Song Competition (Alliance Française, 2023)</p>
             </div>
         </section>
 
         <!-- CONTACT -->
-        <section class="page" id="Contacts" data-title="// Contact">
-            <div class="wrap contact">
-                <h2 class="label">// Get in touch</h2>
-                <p class="contact-line">Open to data analytics, AI and technology roles. The fastest way to reach me is email.</p>
-                <div class="pills">
-                    <a class="pill" href="mailto:kuhumgupta@gmail.com"><i class="icon-mail" aria-hidden="true"></i>Email</a>
-                    <a class="pill" href="https://www.linkedin.com/in/kuhu-gupta-3b9886264/" target="_blank" rel="noopener"><i class="devicon-linkedin-plain" aria-hidden="true"></i>LinkedIn</a>
-                    <a class="pill" href="https://github.com/kuhu14" target="_blank" rel="noopener"><i class="devicon-github-original" aria-hidden="true"></i>GitHub</a>
-                    <a class="pill" href="https://wa.me/6583055199" target="_blank" rel="noopener"><i class="icon-message-circle" aria-hidden="true"></i>WhatsApp</a>
+        <section class="page page-dark" id="Contacts" data-title="Contact">
+            <div class="wrap">
+                <h2 class="heading"><span class="num">05</span>Contact</h2>
+                <div class="contact-card">
+                    <p class="contact-line">Let's build something with data.</p>
+                    <p class="contact-sub">I'm open to data analytics, AI and technology roles. Email is the quickest way to reach me.</p>
+                    <div class="contact-links">
+                        <a class="contact-link" href="mailto:kuhumgupta@gmail.com"><span class="ci"><i class="icon-mail" aria-hidden="true"></i></span><span><strong>Email</strong><small>kuhumgupta@gmail.com</small></span></a>
+                        <a class="contact-link" href="https://www.linkedin.com/in/kuhu-gupta-3b9886264/" target="_blank" rel="noopener"><span class="ci"><i class="devicon-linkedin-plain" aria-hidden="true"></i></span><span><strong>LinkedIn</strong><small>kuhu-gupta</small></span></a>
+                        <a class="contact-link" href="https://github.com/kuhu14" target="_blank" rel="noopener"><span class="ci"><i class="devicon-github-original" aria-hidden="true"></i></span><span><strong>GitHub</strong><small>kuhu14</small></span></a>
+                        <a class="contact-link" href="https://wa.me/6583055199" target="_blank" rel="noopener"><span class="ci"><i class="icon-message-circle" aria-hidden="true"></i></span><span><strong>WhatsApp</strong><small>Message me</small></span></a>
+                    </div>
                 </div>
-                <footer class="footer">&copy; 2026 Kuhu Gupta</footer>
+                <footer class="footer">&copy; 2026 Kuhu Gupta · Built by hand with HTML &amp; CSS</footer>
             </div>
         </section>
     </main>
 
     <script>
-        // Fade sections in as they scroll into view
+        var reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        // Reveal elements with a small stagger as they scroll into view
         (function () {
-            if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-            var els = document.querySelectorAll('.label, .about, .skills, .card, .history li, .contact-line');
-            els.forEach(function (el) { el.classList.add('reveal'); });
+            if (!('IntersectionObserver' in window) || reduceMotion) return;
+            var els = document.querySelectorAll('.heading, .about-text, .about-side, .skill-group, .card, .history li, .contact-card');
+            els.forEach(function (el) {
+                var sibs = el.parentElement ? Array.prototype.indexOf.call(el.parentElement.children, el) : 0;
+                el.style.transitionDelay = Math.min(sibs, 5) * 70 + 'ms';
+                el.classList.add('reveal');
+            });
             var io = new IntersectionObserver(function (entries) {
                 entries.forEach(function (e) {
                     if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
@@ -255,11 +306,43 @@
             }, { threshold: 0.1 });
             els.forEach(function (el) { io.observe(el); });
         })();
-        // Top-bar title follows the section on screen, with a roll animation
+
+        // Rotating word in the hero
+        (function () {
+            var el = document.querySelector('.rotator-word');
+            var words = ['dashboards', 'ML pipelines', 'AI-powered apps', 'clear decisions'];
+            var i = 0;
+            if (reduceMotion) return;
+            setInterval(function () {
+                el.classList.add('swap-out');
+                setTimeout(function () {
+                    i = (i + 1) % words.length;
+                    el.textContent = words[i];
+                    el.classList.remove('swap-out');
+                }, 250);
+            }, 2400);
+        })();
+
+        // Count the hero KPIs up from zero
+        (function () {
+            if (reduceMotion) return;
+            document.querySelectorAll('[data-count]').forEach(function (el) {
+                var target = +el.dataset.count, start = null, dur = 1200;
+                function step(t) {
+                    if (start === null) start = t;
+                    var p = Math.min((t - start) / dur, 1);
+                    el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))).toLocaleString('en-US');
+                    if (p < 1) requestAnimationFrame(step);
+                }
+                el.textContent = '0';
+                requestAnimationFrame(step);
+            });
+        })();
+
+        // Top-bar title follows the section on screen, with a slide animation
         (function () {
             var brand = document.querySelector('.brand-text');
             var links = document.querySelectorAll('.nav a');
-            var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
             var current = 'Home', timer;
             function show(id, title) {
                 if (id === current) return;
@@ -269,7 +352,7 @@
                     a.classList.toggle('active', on);
                     if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
                 });
-                if (reduce) { brand.textContent = title; return; }
+                if (reduceMotion) { brand.textContent = title; return; }
                 clearTimeout(timer);
                 brand.classList.add('roll-out');
                 timer = setTimeout(function () {
