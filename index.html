@@ -20,6 +20,7 @@
             <span class="brand-window" aria-live="polite"><span class="brand-text">Home</span></span>
         </a>
         <nav class="nav" aria-label="Sections">
+            <a href="#Home">Home</a>
             <a href="#About">About</a>
             <a href="#Skills">Skills</a>
             <a href="#Projects">Projects</a>
@@ -344,16 +345,17 @@
         (function () {
             var brand = document.querySelector('.brand-text');
             var links = document.querySelectorAll('.nav a');
-            var current = 'Home', timer;
+            var current = null, timer;
             function show(id, title) {
                 if (id === current) return;
+                var first = current === null;
                 current = id;
                 links.forEach(function (a) {
                     var on = a.getAttribute('href') === '#' + id;
                     a.classList.toggle('active', on);
                     if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
                 });
-                if (reduceMotion) { brand.textContent = title; return; }
+                if (reduceMotion || first) { brand.textContent = title; return; }
                 clearTimeout(timer);
                 brand.classList.add('roll-out');
                 timer = setTimeout(function () {
