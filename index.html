@@ -11,7 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/font/lucide.css">
-    <link rel="stylesheet" href="/asset/css/styles.css?v=20261211l">
+    <link rel="stylesheet" href="/asset/css/styles.css?v=20261211m">
 </head>
 <body>
     <header class="topbar">
@@ -116,7 +116,7 @@
         <section class="page" id="Skills" data-title="Skills">
             <div class="wrap">
                 <h2 class="heading"><span class="num">02</span>Skills</h2>
-                <p class="hint">Hover over an icon to see what it is.</p>
+                <p class="hint"><span class="hint-hover">Hover over</span><span class="hint-tap">Tap</span> an icon to see what it is.</p>
                 <div class="skills">
                     <div class="skill-group">
                         <h3>Programming</h3>
@@ -427,6 +427,7 @@
                 function open() {
                     clearTimeout(reset);
                     el.style.marginRight = '';
+                    el.style.translate = '';
                     // Measure the button collapsed (for its position) and fully open (for its width),
                     // independent of wherever the hover transition currently is
                     el.classList.add('skill-measure');
@@ -436,12 +437,25 @@
                     el.classList.remove('skill-measure', 'skill-measure-open');
                     var over = left + openWidth - el.parentElement.getBoundingClientRect().right;
                     if (over > 0) el.style.marginRight = -Math.ceil(over + 1) + 'px';
+                    // On narrow screens there may be no room on the right either: slide it left to stay on screen
+                    var offScreen = left + openWidth - (document.documentElement.clientWidth - 8);
+                    el.style.translate = offScreen > 0 ? -Math.ceil(offScreen) + 'px 0' : '';
                 }
-                function close() { reset = setTimeout(function () { el.style.marginRight = ''; }, 320); }
+                function close() { reset = setTimeout(function () { el.style.marginRight = ''; el.style.translate = ''; }, 320); }
                 el.addEventListener('mouseenter', open);
                 el.addEventListener('focus', open);
                 el.addEventListener('mouseleave', close);
-                el.addEventListener('blur', close);
+                el.addEventListener('blur', function () { el.classList.remove('open'); close(); });
+                // Touch screens have no hover: a tap opens the button the same way, and closes the others
+                el.addEventListener('click', function () {
+                    var wasOpen = el.classList.contains('open');
+                    document.querySelectorAll('.skill.open').forEach(function (other) {
+                        other.classList.remove('open');
+                        other.style.marginRight = '';
+                        other.style.translate = '';
+                    });
+                    if (!wasOpen) { el.classList.add('open'); open(); }
+                });
             });
         })();
 

@@ -310,7 +310,7 @@ a{ color: inherit; }
     overflow: hidden;
     transition: max-width .3s ease, opacity .2s ease, margin-left .3s ease;
 }
-.skill:hover, .skill:focus-visible{
+.skill:hover, .skill:focus-visible, .skill.open{
     position: relative;
     z-index: 2;
     transform: scale(1.08);
@@ -318,13 +318,14 @@ a{ color: inherit; }
     color: var(--dark);
     border-color: var(--dark);
 }
-.skill:hover .skill-name, .skill:focus-visible .skill-name{ max-width: 180px; opacity: 1; margin-left: 10px; }
+.skill:hover .skill-name, .skill:focus-visible .skill-name, .skill.open .skill-name{ max-width: 180px; opacity: 1; margin-left: 10px; }
 .skill.skill-measure{ transform: none !important; }
 .skill.skill-measure .skill-name{ max-width: 0 !important; margin-left: 0 !important; transition: none !important; }
 .skill.skill-measure-open .skill-name{ max-width: 180px !important; margin-left: 10px !important; }
+.hint-tap{ display: none; }
 @media (hover: none){
-    .skill-name{ max-width: none; opacity: 1; margin-left: 8px; }
-    .hint{ display: none; }
+    .hint-hover{ display: none; }
+    .hint-tap{ display: inline; }
 }
 
 /* ---------- Tags ---------- */
