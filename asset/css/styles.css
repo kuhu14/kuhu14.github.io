@@ -3,7 +3,7 @@
    Palette (original site, with sage in place of the neon green):
      green     rgb(178, 201, 171)   sage
      dark      rgb(34, 90, 46)      forest green
-     teal      rgb(0, 127, 115)
+     teal      rgb(34, 90, 46)      forest green (alternate sections)
      off-white  seashell
      grey       #ccc
    Sections alternate off-white / green (teal); every component
@@ -12,7 +12,7 @@
 :root{
     --green: rgb(178, 201, 171);
     --dark: rgb(34, 90, 46);
-    --teal: rgb(0, 127, 115);
+    --teal: rgb(34, 90, 46);
     --paper: seashell;
     --grey: #ccc;
     --bar: 60px;
