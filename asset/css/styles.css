@@ -94,11 +94,93 @@
 }
 img{
     border-radius: 5px;
+    max-width: 100%;
+    height: auto;
 }
-a:hover{
-    display: inline;
-    text-decoration: underline;
-    font-size: large;
+
+/* Keep the About section photo from being squeezed by the text */
+.row2 > div:last-child{
+    flex-shrink: 0;
+    max-width: 40%;
+    padding-left: 20px;
+}
+
+/* Header + nav links */
+.header{
+    align-items: center;
+    z-index: 10;
+}
+.nav{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.nav a{
+    color: rgb(0, 65, 61);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 20px;
+    transition: background-color 0.2s, color 0.2s;
+}
+.nav a:hover,
+.nav a:focus-visible{
+    background-color: rgb(0, 65, 61);
+    color: seashell;
+}
+
+/* Phones and small tablets */
+@media (max-width: 768px){
+    .header{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .header .box{
+        padding: 8px;
+    }
+    .nav{
+        justify-content: center;
+        gap: 4px;
+    }
+    .nav a{
+        font-size: 14px;
+        padding: 6px 10px;
+    }
+    .row1, .row2, .row3, .row4, .row5, .row6{
+        flex-direction: column;
+        height: auto;
+        text-align: center;
+        gap: 20px;
+        padding: 30px 16px;
+    }
+    .row4, .row6{
+        align-items: stretch;
+    }
+    .header > *,
+    .row1 > *, .row2 > *, .row3 > *, .row4 > *, .row5 > *, .row6 > *{
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        padding-left: 0;
+    }
+    .image-container img{
+        max-width: 40%;
+        object-fit: contain;
+    }
+    .box1, .box2{
+        padding: 24px;
+        margin: 0;
+    }
+    .image-container img{
+        height: 50px;
+        margin: 8px;
+    }
+    .row2 br, .row3 br, .row5 br, .row1 br{
+        display: none;
+    }
 }
 .image-container img {
     width: auto;
