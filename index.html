@@ -350,6 +350,10 @@
                 if (id === current) return;
                 var first = current === null;
                 current = id;
+                // Keep the address bar in sync (#Home, #About, ...) without jumping or adding history entries
+                if (location.hash !== '#' + id && history.replaceState) {
+                    history.replaceState(null, '', '#' + id);
+                }
                 links.forEach(function (a) {
                     var on = a.getAttribute('href') === '#' + id;
                     a.classList.toggle('active', on);
