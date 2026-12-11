@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200" role="img" aria-label="Code editor, chart and model pipeline">
+  <rect width="600" height="200" rx="8" fill="#FFF5EE"/>
+  <!-- code editor -->
+  <rect x="30" y="30" width="200" height="140" rx="10" fill="#00413D"/>
+  <circle cx="46" cy="45" r="4" fill="#64F169"/><circle cx="59" cy="45" r="4" fill="#CCCCCC"/><circle cx="72" cy="45" r="4" fill="#CCCCCC"/>
+  <g stroke-width="6" stroke-linecap="round">
+    <line x1="48" y1="70" x2="110" y2="70" stroke="#64F169"/><line x1="120" y1="70" x2="170" y2="70" stroke="#FFF5EE"/>
+    <line x1="64" y1="88" x2="140" y2="88" stroke="#CCCCCC"/><line x1="64" y1="106" x2="190" y2="106" stroke="#007F73"/>
+    <line x1="64" y1="124" x2="120" y2="124" stroke="#CCCCCC"/><line x1="48" y1="142" x2="96" y2="142" stroke="#64F169"/>
+  </g>
+  <!-- arrow -->
+  <path d="M245 100 h40 m-10 -10 l10 10 -10 10" fill="none" stroke="#007F73" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- pipeline -->
+  <g fill="#007F73"><rect x="300" y="55" width="60" height="30" rx="6"/><rect x="300" y="115" width="60" height="30" rx="6"/></g>
+  <rect x="380" y="85" width="60" height="30" rx="6" fill="#00413D"/>
+  <g stroke="#00413D" stroke-width="3" fill="none"><path d="M360 70 C372 70 368 100 380 100"/><path d="M360 130 C372 130 368 100 380 100"/></g>
+  <path d="M450 100 h25 m-8 -8 l8 8 -8 8" fill="none" stroke="#007F73" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- result chart -->
+  <rect x="485" y="40" width="90" height="120" rx="10" fill="#007F73"/>
+  <g fill="#FFF5EE"><rect x="498" y="115" width="14" height="30" rx="2"/><rect x="516" y="95" width="14" height="50" rx="2"/></g>
+  <rect x="534" y="65" width="14" height="80" rx="2" fill="#64F169"/>
+  <rect x="498" y="52" width="40" height="6" rx="3" fill="#FFF5EE"/>
+</svg>

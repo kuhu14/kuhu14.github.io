@@ -189,3 +189,115 @@ img{
     transition: transform 0.3s;
     margin: 20px;
 }
+/* ---------- Full-screen "pages" for each nav destination ---------- */
+.page{
+    background-color: seashell;
+}
+.page-dark{
+    background-color: rgb(0, 127, 115);
+}
+
+/* Desktop / laptop: each section fills exactly one screen below the header */
+@media (min-width: 769px){
+    .container{
+        scroll-padding-top: 60px;
+    }
+    .header{
+        height: 60px;
+        box-sizing: border-box;
+    }
+    .page{
+        min-height: calc(100vh - 60px);
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        padding: 10px 0;
+    }
+    .page > div{
+        height: auto;
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+    .page br{
+        display: none;
+    }
+    .page h2{
+        margin-top: 8px;
+    }
+    /* section heading strips with a picture */
+    .row3 img, .row5 img{
+        max-height: 20vh;
+        width: auto;
+    }
+    .row1 img{
+        max-height: 55vh;
+        width: auto;
+    }
+    .row2 > div:last-child img{
+        max-height: 60vh;
+        width: auto;
+    }
+    /* tighter cards */
+    .box1, .box2{
+        padding: 18px 26px;
+        margin: 8px 12px;
+        flex: 1;
+    }
+    .box1 p, .box2 p{
+        margin-top: 6px;
+    }
+    .box2 h3{
+        margin-top: 4px;
+    }
+    .image-container img{
+        height: 60px;
+        margin: 10px 14px 0 0;
+    }
+    .image-container p{
+        margin-top: 8px;
+    }
+    .image-container h1{
+        margin-top: 14px;
+    }
+    /* contact links list */
+    #Contacts .row1 > div:last-child > div{
+        margin: 14px 0;
+    }
+}
+
+/* Phones: sections flow naturally; keep anchors clear of the taller header */
+@media (max-width: 768px){
+    .container{
+        scroll-padding-top: 130px;
+    }
+}
+
+/* Shorter laptop screens: compact the busiest sections so they still fit */
+@media (min-width: 769px) and (max-height: 820px){
+    .row3 img, .row5 img{
+        max-height: 14vh;
+    }
+    .page h1{
+        font-size: 1.7em;
+    }
+    .box1, .box2{
+        padding: 12px 20px;
+        margin: 6px 10px;
+    }
+    .box1 p, .box2 p{
+        font-size: 14px;
+        margin-top: 4px;
+    }
+    .box2 h2{
+        font-size: 1.25em;
+    }
+}
+
+/* Phones: skill icons (this rule must come after the base .image-container rule) */
+@media (max-width: 768px){
+    .image-container img{
+        height: 50px;
+        margin: 8px;
+    }
+}
