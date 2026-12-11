@@ -535,6 +535,10 @@ a{ color: inherit; }
     font-size: 14.5px;
     margin: -8px 0 20px;
 }
+.now:has(+ .now){ margin-bottom: 8px; }
+.now-done i{ width: 10px; display: flex; justify-content: center; color: var(--teal); font-size: 16px; flex: none; }
+.now-done a{ text-decoration: underline; text-decoration-color: var(--green); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.now-done a:hover{ text-decoration-color: var(--dark); }
 .now-dot{
     width: 10px; height: 10px;
     border-radius: 50%;
