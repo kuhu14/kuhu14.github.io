@@ -356,6 +356,7 @@ a{ color: inherit; }
     color: var(--teal);
     opacity: .18;
 }
+.badge{ display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; background: var(--green); color: var(--dark); font-weight: 600; letter-spacing: 0.03em; white-space: nowrap; }
 .card-meta{ font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--teal); }
 .card h3{ font-family: var(--display); font-size: 18px; line-height: 1.25; padding-right: 40px; }
 .card-desc{ font-size: 14px; line-height: 1.5; }
