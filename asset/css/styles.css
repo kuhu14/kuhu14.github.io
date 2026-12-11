@@ -2,7 +2,7 @@
    Kuhu Gupta: portfolio
    Palette (original site, with sage in place of the neon green):
      green     rgb(178, 201, 171)   sage
-     dark      rgb(0, 65, 61)
+     dark      rgb(34, 90, 46)      forest green
      teal      rgb(0, 127, 115)
      off-white  seashell
      grey       #ccc
@@ -11,7 +11,7 @@
    ========================================================= */
 :root{
     --green: rgb(178, 201, 171);
-    --dark: rgb(0, 65, 61);
+    --dark: rgb(34, 90, 46);
     --teal: rgb(0, 127, 115);
     --paper: seashell;
     --grey: #ccc;
@@ -342,10 +342,10 @@ a{ color: inherit; }
     border-radius: 16px;
     border-top: 6px solid var(--green);
     padding: 16px 18px 18px;
-    box-shadow: 0 10px 24px rgba(0, 65, 61, 0.25);
+    box-shadow: 0 10px 24px rgba(34, 90, 46, 0.25);
     transition: transform .25s ease, box-shadow .25s ease;
 }
-.card:hover{ transform: translateY(-5px); box-shadow: 0 16px 32px rgba(0, 65, 61, 0.35); }
+.card:hover{ transform: translateY(-5px); box-shadow: 0 16px 32px rgba(34, 90, 46, 0.35); }
 .card-num{
     position: absolute;
     top: 8px; right: 14px;
