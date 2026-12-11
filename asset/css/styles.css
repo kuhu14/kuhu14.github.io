@@ -547,16 +547,20 @@ a{ color: inherit; }
     .menu-open .menu-btn span:nth-child(3){ transform: translateY(-7.5px) rotate(-45deg); }
     /* Dropdown list */
     .nav{
-        position: absolute; top: 100%; left: 0; right: 0;
+        position: absolute; top: calc(100% + 6px); right: 12px;
+        width: 210px;
         flex-direction: column; flex-wrap: nowrap; gap: 0;
         background: var(--green);
-        padding: 4px 16px 12px;
-        box-shadow: 0 12px 20px rgba(34, 90, 46, 0.2);
+        border: 2px solid var(--dark);
+        border-radius: 14px;
+        padding: 4px 14px;
+        box-shadow: 0 12px 24px rgba(34, 90, 46, 0.25);
+        transform-origin: top right;
         transform: translateY(-8px); opacity: 0; visibility: hidden;
         transition: transform .2s ease, opacity .2s ease, visibility .2s;
     }
     .menu-open .nav{ transform: none; opacity: 1; visibility: visible; }
-    .nav a{ font-size: 16px; padding: 12px 4px; border-bottom: 1px solid rgba(34, 90, 46, 0.15); }
+    .nav a{ font-size: 15.5px; padding: 11px 4px; border-bottom: 1px solid rgba(34, 90, 46, 0.2); }
     .nav a:last-child{ border-bottom: 0; }
     .nav a::after{ display: none; }
     .nav a.active{ font-weight: 700; }
@@ -580,17 +584,19 @@ a{ color: inherit; }
 
 /* ---------- Personal touches ---------- */
 .now{
-    display: flex;
-    align-items: center;
-    gap: 10px;
+    position: relative;
+    padding-left: 20px;          /* marker hangs in the gutter so wrapped lines stay aligned */
     font-size: 14.5px;
+    line-height: 1.5;
     margin: -8px 0 20px;
 }
+.now strong{ margin-right: 4px; }
 .now:has(+ .now){ margin-bottom: 8px; }
-.now-done i{ width: 10px; display: flex; justify-content: center; color: var(--teal); font-size: 16px; flex: none; }
+.now-done i{ position: absolute; left: -2px; top: 0.2em; color: var(--teal); font-size: 15px; line-height: 1; }
 .now a, .now-done a{ text-decoration: underline; text-decoration-color: var(--green); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .now-done a:hover{ text-decoration-color: var(--dark); }
 .now-dot{
+    position: absolute; left: 0; top: 0.45em;
     width: 10px; height: 10px;
     border-radius: 50%;
     background: var(--green);
