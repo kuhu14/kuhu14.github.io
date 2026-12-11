@@ -11,7 +11,6 @@
    ========================================================= */
 :root{
     --green: rgb(100, 241, 105);
-    --sage: rgb(178, 201, 171);    /* top bar only */
     --dark: rgb(0, 65, 61);
     --teal: rgb(0, 127, 115);
     --paper: seashell;
@@ -70,7 +69,7 @@ a{ color: inherit; }
     top: 0;
     z-index: 10;
     height: var(--bar);
-    background: var(--sage);
+    background: var(--green);
     color: var(--dark);
     display: flex;
     align-items: center;
