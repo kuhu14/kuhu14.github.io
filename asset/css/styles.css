@@ -285,36 +285,54 @@ a{ color: inherit; }
 }
 .skill-icons{ display: flex; flex-wrap: wrap; gap: 10px; }
 .skill{
+    position: relative;
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     height: 48px;
-    min-width: 48px;
-    padding: 0 13px;
+    width: 48px;
     border: 2px solid var(--fg);
     border-radius: 12px;
     color: var(--fg);
     cursor: default;
     transition: transform .2s ease, background-color .2s ease, color .2s ease;
 }
-.skill i{ font-size: 20px; line-height: 1; width: 18px; display: flex; justify-content: center; }
+.skill i{ position: relative; z-index: 1; font-size: 20px; line-height: 1; width: 18px; display: flex; justify-content: center; }
+/* Brand logos (Simple Icons, CC0) tinted to the current text colour */
+.skill i.brand-icon{ width: 20px; height: 20px; background: currentColor; -webkit-mask: var(--logo) center / contain no-repeat; mask: var(--logo) center / contain no-repeat; }
+/* The name slides out as an overlay, so the row never reflows (no jitter at row ends) */
 .skill-name{
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    height: calc(100% + 4px);
+    display: flex;
+    align-items: center;
+    padding: 0 14px 0 46px;
+    background: var(--green);
+    color: var(--dark);
+    border: 2px solid var(--dark);
+    border-radius: 12px;
     font-weight: 600;
     font-size: 14px;
     white-space: nowrap;
-    max-width: 0;
-    opacity: 0;
+    max-width: 48px;
     overflow: hidden;
-    transition: max-width .3s ease, opacity .2s ease, margin-left .3s ease;
+    opacity: 0;
+    visibility: hidden;
+    transition: max-width .3s ease, opacity .2s ease, visibility .3s;
 }
 .skill:hover, .skill:focus-visible{
+    z-index: 5;
     transform: scale(1.08);
     background: var(--green);
     color: var(--dark);
     border-color: var(--dark);
 }
-.skill:hover .skill-name, .skill:focus-visible .skill-name{ max-width: 180px; opacity: 1; margin-left: 10px; }
+.skill:hover .skill-name, .skill:focus-visible .skill-name{ max-width: 240px; opacity: 1; visibility: visible; }
 @media (hover: none){
-    .skill-name{ max-width: none; opacity: 1; margin-left: 8px; }
+    .skill{ width: auto; min-width: 48px; padding: 0 13px; }
+    .skill-name{ position: static; max-width: none; opacity: 1; visibility: visible; margin-left: 8px; padding: 0; border: 0; background: none; color: inherit; height: auto; }
     .hint{ display: none; }
 }
 
@@ -500,7 +518,11 @@ a{ color: inherit; }
     .logo{ width: 40px; height: 40px; padding: 4px; }
     .h-body > p:last-child{ font-size: 13px; line-height: 1.4; }
     .skills{ gap: 18px 30px; }
-    .skill{ height: 42px; min-width: 42px; padding: 0 11px; }
+    .skill{ height: 42px; }
+    @media (hover: hover){
+        .skill{ width: 42px; }
+        .skill-name{ padding-left: 40px; }
+    }
     .contact-sub{ margin-bottom: 20px; }
     .intro{ font-size: 20px; }
     .about-text p{ margin-bottom: 10px; font-size: 15px; line-height: 1.5; }
